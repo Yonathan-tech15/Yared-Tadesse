@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Yared Taddese | Tech Leader & Operations Specialist</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">
+                    <a href="index.html">Yared Taddese</a>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="mereb.html">Mereb</a></li>
+                    <li><a href="about.html" class="active">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <div class="dark-mode-toggle">
+                    <i class="fas fa-moon"></i>
+                    <label class="switch">
+                        <input type="checkbox" id="darkModeToggle">
+                        <span class="slider round"></span>
+                    </label>
+                </div>
+                <div class="hamburger">
+                    <div class="line"></div>
+                    <div class="line"></div>
+                    <div class="line"></div>
+                </div>
+            </nav>
+        </div>
+    </header>
+<style>
+    /* ===== About Page - Professional Styling ===== */
+/* Hero Section */
+.about-hero {
+    background: linear-gradient(135deg, rgba(37, 99, 235, 0.9) 0%, rgba(5, 150, 105, 0.9) 100%),
+                url('../images/about-bg.jpg') center/cover no-repeat;
+    color: white;
+    text-align: center;
+    padding: 10rem 0 6rem;
+    position: relative;
+    overflow: hidden;
+    animation: fadeIn 0.8s ease;
+}
+
+.about-hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.3);
+    z-index: 0;
+}
+
+.about-hero .container {
+    position: relative;
+    z-index: 1;
+}
+
+.about-hero h1 {
+    font-size: 3.5rem;
+    font-weight: 800;
+    margin-bottom: 1.5rem;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    animation: fadeInDown 0.8s ease;
+}
+
+.about-hero .subtitle {
+    font-size: 1.5rem;
+    max-width: 700px;
+    margin: 0 auto;
+    opacity: 0.9;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+    animation: fadeInUp 0.8s ease;
+}
+
+/* Profile Card */
+.profile-card {
+    display: flex;
+    background: var(--card-bg);
+    border-radius: 16px;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1),
+                0 10px 10px -5px rgba(0, 0, 0, 0.04);
+    overflow: hidden;
+    max-width: 1000px;
+    margin: -5rem auto 5rem;
+    position: relative;
+    z-index: 2;
+    animation: fadeInUp 0.8s ease;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.profile-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+}
+
+.profile-image {
+    flex: 1;
+    min-height: 400px;
+    position: relative;
+}
+
+.profile-image::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to bottom right, 
+                rgba(37, 99, 235, 0.2) 0%, 
+                rgba(5, 150, 105, 0.2) 100%);
+}
+
+.profile-photo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.profile-content {
+    flex: 1;
+    padding: 3rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.profile-content h2 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+    color: var(--primary-color);
+}
+
+.profile-content .title {
+    font-size: 1.25rem;
+    color: var(--secondary-color);
+    font-weight: 600;
+    margin-bottom: 2rem;
+    position: relative;
+    display: inline-block;
+}
+
+.profile-content .title::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 0;
+    width: 50px;
+    height: 3px;
+    background: var(--secondary-color);
+}
+
+.profile-content p {
+    color: var(--text-light);
+    margin-bottom: 2rem;
+    line-height: 1.8;
+}
+
+.linkedin-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.75rem;
+    background: #0077b5;
+    color: white;
+    padding: 1rem 2rem;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    width: fit-content;
+    box-shadow: 0 4px 6px rgba(0, 119, 181, 0.2);
+}
+
+.linkedin-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 15px rgba(0, 119, 181, 0.3);
+    background: #006097;
+}
+
+.linkedin-btn i {
+    font-size: 1.25rem;
+}
+
+/* Bio Section */
+.bio-section {
+    max-width: 800px;
+    margin: 0 auto 6rem;
+    text-align: center;
+    animation: fadeIn 0.8s ease;
+}
+
+.bio-section h2 {
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+    color: var(--primary-color);
+    position: relative;
+    display: inline-block;
+}
+
+.bio-section h2::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 4px;
+    background: var(--secondary-color);
+}
+
+.bio-section p {
+    font-size: 1.1rem;
+    margin-bottom: 1.5rem;
+    line-height: 1.9;
+    color: var(--text-light);
+}
+
+/* Timeline Section */
+.timeline-section {
+    margin: 6rem auto;
+    max-width: 900px;
+    animation: fadeIn 0.8s ease;
+}
+
+.timeline-section h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 4rem;
+    color: var(--primary-color);
+    position: relative;
+}
+
+.timeline-section h2::after {
+    content: '';
+    position: absolute;
+    bottom: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100px;
+    height: 4px;
+    background: var(--secondary-color);
+}
+
+.timeline {
+    position: relative;
+    padding-left: 30px;
+}
+
+.timeline::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 4px;
+    background: linear-gradient(to bottom, 
+                var(--primary-color), 
+                var(--secondary-color));
+    border-radius: 4px;
+}
+
+.timeline-item {
+    position: relative;
+    margin-bottom: 4rem;
+    padding-left: 3rem;
+}
+
+.timeline-item:last-child {
+    margin-bottom: 0;
+}
+
+.timeline-item::before {
+    content: '';
+    position: absolute;
+    left: -13px;
+    top: 10px;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: var(--bg-color);
+    border: 4px solid var(--primary-color);
+    box-shadow: 0 0 0 4px var(--bg-secondary);
+}
+
+.timeline-date {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--primary-color);
+    margin-bottom: 0.75rem;
+    display: inline-block;
+    background: var(--bg-secondary);
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+}
+
+.timeline-content {
+    background: var(--card-bg);
+    padding: 2.5rem;
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+    transition: transform 0.3s ease;
+}
+
+.timeline-content:hover {
+    transform: translateY(-5px);
+}
+
+.timeline-content h3 {
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+    color: var(--text-color);
+}
+
+.timeline-content .company {
+    color: var(--secondary-color);
+    font-weight: 600;
+    margin-bottom: 1.5rem;
+    display: block;
+}
+
+.timeline-content ul {
+    list-style: none;
+}
+
+.timeline-content li {
+    position: relative;
+    padding-left: 2rem;
+    margin-bottom: 1rem;
+    color: var(--text-light);
+    line-height: 1.7;
+}
+
+.timeline-content li::before {
+    content: '▹';
+    position: absolute;
+    left: 0;
+    color: var(--secondary-color);
+}
+
+/* Skills Section */
+.skills-section {
+    margin: 8rem auto;
+    max-width: 1000px;
+    animation: fadeIn 0.8s ease;
+}
+
+.skills-section h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 5rem;
+    color: var(--primary-color);
+    position: relative;
+}
+
+.skills-section h2::after {
+    content: '';
+    position: absolute;
+    bottom: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100px;
+    height: 4px;
+    background: var(--secondary-color);
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2.5rem;
+}
+
+.skill-category {
+    background: var(--card-bg);
+    padding: 2.5rem;
+    border-radius: 16px;
+    box-shadow: var(--shadow);
+    transition: all 0.3s ease;
+    border-top: 4px solid var(--primary-color);
+}
+
+.skill-category:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1),
+                0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}
+
+.skill-category h3 {
+    font-size: 1.5rem;
+    margin-bottom: 2rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    color: var(--primary-color);
+}
+
+.skill-category i {
+    font-size: 1.75rem;
+    width: 50px;
+    height: 50px;
+    background: linear-gradient(135deg, 
+                var(--primary-color) 0%, 
+                var(--secondary-color) 100%);
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.skill-category ul {
+    list-style: none;
+}
+
+.skill-category li {
+    padding: 1rem 0;
+    border-bottom: 1px dashed var(--border-color);
+    color: var(--text-light);
+    font-size: 1.1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.skill-category li::before {
+    content: '';
+    display: block;
+    width: 8px;
+    height: 8px;
+    background: var(--secondary-color);
+    border-radius: 50%;
+}
+
+.skill-category li:last-child {
+    border-bottom: none;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .profile-card {
+        flex-direction: column;
+        max-width: 700px;
+    }
+    
+    .profile-image {
+        min-height: 300px;
+    }
+}
+
+@media (max-width: 768px) {
+    .about-hero {
+        padding: 8rem 0 4rem;
+    }
+    
+    .about-hero h1 {
+        font-size: 2.75rem;
+    }
+    
+    .profile-card {
+        margin-top: -3rem;
+        margin-bottom: 3rem;
+    }
+    
+    .bio-section h2,
+    .timeline-section h2,
+    .skills-section h2 {
+        font-size: 2rem;
+    }
+    
+    .timeline {
+        padding-left: 20px;
+    }
+    
+    .timeline-item {
+        padding-left: 2rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .about-hero h1 {
+        font-size: 2.25rem;
+    }
+    
+    .about-hero .subtitle {
+        font-size: 1.25rem;
+    }
+    
+    .profile-content {
+        padding: 2rem;
+    }
+    
+    .profile-content h2 {
+        font-size: 2rem;
+    }
+    
+    .timeline-content {
+        padding: 1.5rem;
+    }
+    
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+</style>
+    <main>
+        <section class="about-hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>My Professional Journey</h1>
+                    <p class="subtitle">From Software Engineering to Operational Leadership</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="about-section">
+            <div class="container">
+                <div class="profile-card">
+                    <div class="profile-image">
+                        <!-- Replace with your image -->
+                        <img src="Screenshot 2025-08-12 132129.png" alt="Yared Taddese" class="profile-photo">
+                    </div>
+                    <div class="profile-content">
+                        <h2>Yared Taddese</h2>
+                        <p class="title">Tech Lead & Operations Specialist</p>
+                        <div class="profile-links">
+                            <a href="https://www.linkedin.com/in/yared-taddese/" target="_blank" class="linkedin-btn">
+                                <i class="fab fa-linkedin"></i> LinkedIn Profile
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bio-section">
+                    <h2>Professional Background</h2>
+                    <p>With a foundation in Software Engineering and years of experience in technical leadership, I've developed a unique approach to solving complex operational challenges. My career has been driven by a passion for creating systems that empower teams to do their best work.</p>
+                    <p>Currently leading operations at Mereb Technologies, I focus on aligning technical solutions with business objectives to drive measurable results. My systematic approach combines technical depth with strategic thinking to optimize workflows and team performance.</p>
+                </div>
+
+                <div class="timeline-section">
+                    <h2>Career Timeline</h2>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-date">2022 - Present</div>
+                            <div class="timeline-content">
+                                <h3>Operations Lead</h3>
+                                <p class="company">Mereb Technologies</p>
+                                <ul>
+                                    <li>Streamlined project management processes, reducing delivery times by 30%</li>
+                                    <li>Implemented team performance frameworks increasing productivity by 25%</li>
+                                    <li>Led cross-functional teams on 10+ technical projects</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-date">2018 - 2022</div>
+                            <div class="timeline-content">
+                                <h3>Tech Lead</h3>
+                                <p class="company">Previous Organization</p>
+                                <ul>
+                                    <li>Architected scalable backend systems handling 1M+ requests daily</li>
+                                    <li>Mentored 15+ junior developers in best practices</li>
+                                    <li>Established CI/CD pipelines reducing deployment times by 40%</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-date">2015 - 2018</div>
+                            <div class="timeline-content">
+                                <h3>Software Engineer</h3>
+                                <p class="company">Previous Organization</p>
+                                <ul>
+                                    <li>Developed core features for enterprise applications</li>
+                                    <li>Optimized database queries improving performance by 60%</li>
+                                    <li>Implemented automated testing reducing bugs by 35%</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skills-section">
+                    <h2>Core Competencies</h2>
+                    <div class="skills-grid">
+                        <div class="skill-category">
+                            <h3><i class="fas fa-code"></i> Technical</h3>
+                            <ul>
+                                <li>System Architecture</li>
+                                <li>Agile Methodologies</li>
+                                <li>Performance Optimization</li>
+                                <li>Cloud Infrastructure</li>
+                            </ul>
+                        </div>
+                        <div class="skill-category">
+                            <h3><i class="fas fa-chart-line"></i> Operational</h3>
+                            <ul>
+                                <li>Process Improvement</li>
+                                <li>Project Management</li>
+                                <li>Team Productivity</li>
+                                <li>Strategic Planning</li>
+                            </ul>
+                        </div>
+                        <div class="skill-category">
+                            <h3><i class="fas fa-users"></i> Leadership</h3>
+                            <ul>
+                                <li>Team Building</li>
+                                <li>Technical Mentorship</li>
+                                <li>Stakeholder Management</li>
+                                <li>Cross-functional Collaboration</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; <span id="year"></span> Yared Taddese. All rights reserved.</p>
+            <div class="social-links">
+                <a href="https://www.linkedin.com/in/yared-taddese/" target="_blank" aria-label="LinkedIn">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

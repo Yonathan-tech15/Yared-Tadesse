@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yared Taddese | Tech Lead & Operations Specialist</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">
+                    <a href="index.html">Yared Taddese</a>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="mereb.html">Mereb</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <div class="dark-mode-toggle">
+                    <i class="fas fa-moon"></i>
+                    <label class="switch">
+                        <input type="checkbox" id="darkModeToggle">
+                        <span class="slider round"></span>
+                    </label>
+                </div>
+                <div class="hamburger">
+                    <div class="line"></div>
+                    <div class="line"></div>
+                    <div class="line"></div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>Streamlining Innovation & Efficiency</h1>
+                    <p class="subtitle">Tech Lead & Operations Specialist at Mereb Technologies</p>
+                    <div class="cta-buttons">
+                        <a href="mereb.html" class="btn primary">My Work at Mereb</a>
+                        <a href="about.html" class="btn secondary">About Me</a>
+                    </div>
+                </div>
+                <!-- In index.html -->
+<div class="hero-image">
+    <div class="gradient-circle"></div>
+    <style>
+      .profile-photo {
+      box-shadow: 0 0 30px 8px rgba(76, 102, 131, 0.6), 0 0 60px 16px rgba(0, 123, 255, 0.3);
+      border-radius: 50%;
+      transition: box-shadow 0.3s;
+      }
+      .profile-photo:hover {
+      box-shadow: 0 0 40px 16px rgba(177, 166, 187, 0.8), 0 0 80px 24px rgba(0, 123, 255, 0.4);
+      }
+    </style>
+    <!-- Replace this with your image -->
+    <img src="Screenshot 2025-08-12 132129.png" alt="Yared Taddese" class="profile-photo">
+</div>
+                </div>
+            </div>
+        </section>
+        
+
+        <section class="highlights">
+            <div class="container">
+                <h2>Key Expertise</h2>
+                <div class="highlight-cards">
+                    <div class="card">
+                        <i class="fas fa-project-diagram"></i>
+                        <h3>Project Management</h3>
+                        <p>Leading cross-functional teams to deliver complex technical projects on time and within scope.</p>
+                    </div>
+                    <div class="card">
+                        <i class="fas fa-cogs"></i>
+                        <h3>Operational Efficiency</h3>
+                        <p>Optimizing workflows and processes to maximize team productivity and reduce waste.</p>
+                    </div>
+                    <div class="card">
+                        <i class="fas fa-users"></i>
+                        <h3>Team Leadership</h3>
+                        <p>Empowering teams to achieve their full potential through mentorship and strategic guidance.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; <span id="year"></span> Yared Taddese. All rights reserved.</p>
+            <div class="social-links">
+                <a href="https://www.linkedin.com/in/yared-taddese/" target="_blank" aria-label="LinkedIn">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+    <script>
+      // Dark mode toggle logic
+const toggle = document.getElementById("dark-mode-toggle");
+toggle.addEventListener("click", () => {
+  document.body.classList.toggle("dark-theme");
+});
+    </script>
+</body>
+</html>
